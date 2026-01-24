@@ -11,5 +11,6 @@ const getPostById = async (req, res) => {
 
 module.exports = {
     // ... your other controllers like getAllPosts
+    // ... your other controllers like getAllPosts
     getPostById
 };
